@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Job Application Automation Suite" parallel="false" verbose="1">
+
+    <test name="LinkedIn Job Application Tests" preserve-order="true">
+        <classes>
+            <class name="org.example.tests.LinkedInJobApplicationTest">
+                <methods>
+                    <include name="testLinkedInJobApplication"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Naukri Job Application Tests" preserve-order="true">
+        <classes>
+            <class name="org.example.tests.NaukriJobApplicationTest">
+                <methods>
+                    <include name="testNaukriJobApplication"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

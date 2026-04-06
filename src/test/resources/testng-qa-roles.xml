@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="QA and Testing Roles Job Application Suite" parallel="false" verbose="1">
+
+    <test name="LinkedIn QA Jobs" preserve-order="true">
+        <classes>
+            <class name="org.example.tests.QAJobApplicationTest">
+                <methods>
+                    <include name="testLinkedInQAJobApplication"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Naukri QA Jobs" preserve-order="true">
+        <classes>
+            <class name="org.example.tests.QAJobApplicationTest">
+                <methods>
+                    <include name="testNaukriQAJobApplication"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
